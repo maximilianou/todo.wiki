@@ -3,5 +3,13 @@
 
 # TODO 
 
+https://my.indeed.com/p/maximilianou-s1rmnyx
+
+https://twitter.com/maximilianou?lang=en
+
+https://maximilianou.blogspot.com/
+
+
 ###### ( everything is a draft )
+
 
